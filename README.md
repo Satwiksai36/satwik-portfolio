@@ -1,36 +1,120 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🚀 Satwik Portfolio
 
-## Getting Started
+A modern and responsive portfolio website built with **Next.js**, **TypeScript**, and **Tailwind CSS**, featuring smooth animations and an elegant user interface to showcase projects, skills, and contact information.
 
-First, run the development server:
+---
+
+## ✨ Features
+
+- 📱 Fully responsive design
+- ⚡ Fast and optimized performance
+- 🎨 Modern and clean UI
+- ✨ Smooth animations and transitions
+- 🧑‍💻 About section
+- 🛠️ Skills showcase
+- 📂 Projects section
+- 📬 Contact section
+- 🌙 Dark theme design
+- 🔥 Built with Next.js and TypeScript
+
+---
+
+## 🛠️ Tech Stack
+
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+- Framer Motion
+
+---
+
+## 📂 Project Structure
+
+```text
+app/
+components/
+public/
+Assets-port/
+package.json
+```
+
+---
+
+## 🚀 Getting Started
+
+### Clone the repository
+
+```bash
+git clone https://github.com/Satwiksai36/sample-portfolio1.git
+```
+
+### Navigate to the project directory
+
+```bash
+cd sample-portfolio1
+```
+
+### Install dependencies
+
+```bash
+npm install
+```
+
+### Run the development server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open your browser and visit:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```text
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## 📸 Sections
 
-To learn more about Next.js, take a look at the following resources:
+- Home
+- About
+- Skills
+- Projects
+- Contact
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 📦 Production Build
 
-## Deploy on Vercel
+Build the project:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+```bash
+npm run build
+```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Start the production server:
+
+```bash
+npm start
+```
+
+---
+
+## 🤝 Contributing
+
+Contributions, issues, and feature requests are welcome.
+
+---
+
+## 👨‍💻 Author
+
+**Satwik Sai**
+
+GitHub: https://github.com/Satwiksai36
+
+---
+
+## ⭐ Show Your Support
+
+If you found this project helpful, please give it a ⭐ on GitHub!
